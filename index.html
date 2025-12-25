@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Dành cho cậu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #faf7f5;
+      color: #333;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      font-weight: normal;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px 20px;
+      margin-bottom: 15px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .question {
+      font-weight: bold;
+    }
+    .answer {
+      display: none;
+      margin-top: 10px;
+      line-height: 1.6;
+    }
+    .footer {
+      margin-top: 40px;
+      font-style: italic;
+      text-align: center;
+    }
+  </style>
+  <script>
+    function toggleAnswer(id) {
+      const el = document.getElementById(id);
+      el.style.display = el.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</head>
+<body>
+
+<h1>Những điều cậu từng nói…</h1>
+<p style="text-align:center;">và những điều tớ muốn trả lời</p>
+
+<div class="card" onclick="toggleAnswer('a1')">
+  <div class="question">Tớ biết tớ đang trì hoãn nhưng thực ra tớ sợ phải bắt đầu.</div>
+  <div class="answer" id="a1">
+    Tớ hiểu. Bắt đầu với ai đó luôn đắn đo, nhất là khi mình từng bị phản bội.
+    Nhưng tớ không nghĩ bắt đầu là đánh cược.
+    Với tớ, nó giống như mở ra một con đường mới, chậm cũng được, miễn là có người đi cùng.
+    Nếu một ngày cậu thấy đủ an tâm, tớ mong người ở bên cạnh cậu lúc đó là tớ —
+    không vồ vập, chỉ đồng hành cùng… với nhiều bánh bông lan.
+  </div>
+</div>
+
+<div class="card" onclick="toggleAnswer('a2')">
+  <div class="question">Tớ cho đi quá nhiều đến mức không còn gì cho bản thân.</div>
+  <div class="answer" id="a2">
+    Có những mối quan hệ khiến mình quen với việc cho đi đến kiệt sức,
+    đến mức quên mất mình cũng cần được thương.
+    Điều đó không phải lỗi của cậu.
+    Nếu mình bắt đầu lại, tớ không muốn cậu phải gồng lên nữa.
+    Tớ muốn là người ở bên, chăm cậu, thương cậu,
+    và làm cậu cười hớ hớ mỗi lần tớ phóng xe tới,
+    trên tay là một bó hoa.
+  </div>
+</div>
+
+<div class="card" onclick="toggleAnswer('a3')">
+  <div class="question">Tớ nói tớ ổn nhưng thật ra không.</div>
+  <div class="answer" id="a3">
+    Nếu có lúc cậu không ổn mà không biết nói sao,
+    thì chỉ cần cho tớ một dấu hiệu thôi cũng được.
+    Tớ không giỏi đoán cảm xúc,
+    nhưng tớ luôn sẵn sàng khi cậu cần.
+    Chỉ cần không để cậu một mình,
+    thì tớ luôn sẵn sàng.
+  </div>
+</div>
+
+<div class="card" onclick="toggleAnswer('a4')">
+  <div class="question">Khi tổn thương, tớ thường khóc nhưng không để ai biết.</div>
+  <div class="answer" id="a4">
+    Khóc không yếu đâu, chỉ là cậu quen tự chịu một mình.
+    Nhưng nếu mệt quá, cậu không cần phải giấu nữa.
+    Ở bên tớ, tớ chỉ mong cậu được thoải mái hơn một chút,
+    như tối nọ — được cười nhiều hơn,
+    ăn ngon hơn,
+    và không phải lo sẽ bị tổn thương thêm.
+    Tớ không hứa che chở được mọi thứ,
+    nhưng tớ hứa sẽ không làm cậu buồn thêm.
+  </div>
+</div>
+
+<div class="card" onclick="toggleAnswer('a5')">
+  <div class="question">Thà tự làm khó mình còn hơn phải nhờ giúp đỡ.</div>
+  <div class="answer" id="a5">
+    Cậu mạnh mẽ theo cách rất riêng,
+    nhưng không phải lúc nào cũng cần tự gánh hết.
+    Tớ không hơn cậu nhiều,
+    chỉ là đi trước vài trải nghiệm.
+    Nếu cậu cho phép,
+    tớ muốn được ở bên để cùng nghĩ,
+    cùng làm,
+    cùng học.
+    Không phải dựa dẫm,
+    mà là cùng nhau tốt hơn.
+  </div>
+</div>
+
+<div class="footer">
+  Mọi điều tớ viết ở đây đều là thật lòng.<br>
+  Sau tối hôm mình hẹn hò.
+</div>
+
+</body>
+</html>
